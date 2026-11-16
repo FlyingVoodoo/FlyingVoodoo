@@ -27,18 +27,6 @@
 
 ---
 
-<details>
-<summary><b>[ personal_note ]</b></summary>
-<br>
-<blockquote>
-  <p align="left">
-    <b>"Just when I thought I was out, they pull me back in."</b>
-    <br>
-    <i>- Silvio Dante, The Sopranos</i>
-  </p>
-</blockquote>
-</details>
-
 <p align="center">
 <a href="mailto:motysha1905@gmail.com"><img src="https://img.shields.io/badge/Email-121212?style=flat-square&logo=gmail&logoColor=white" /></a>
 <a href="https://t.me/fi155333"><img src="https://img.shields.io/badge/Telegram-121212?style=flat-square&logo=telegram&logoColor=white" /></a>
