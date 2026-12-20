@@ -7,8 +7,8 @@
 ---
 
 <p align="center">
-  <a href="https://go-skill-icons.netlify.app/">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=c,cpp,java,golang,unrealengine,cmake,python,docker,kubernetes,linux,postgresql,redis,ansible,terraform,grafana,prometheus,nginx,git,githubactions,jenkins,gitlab,bash,fedora&theme=dark&perline=11" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=c,cpp,java,go,unreal,cmake,py,docker,kubernetes,linux,postgres,redis,ansible,terraform,grafana,prometheus,nginx,git,githubactions,jenkins,gitlab,bash&theme=dark&perline=11" />
   </a>
 </p>
 
