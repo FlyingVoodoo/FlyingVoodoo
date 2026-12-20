@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://go-skill-icons.netlify.app/">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=c,cpp,java,go,unrealengine,cmake,python,docker,kubernetes,linux,postgresql,redis,ansible,terraform,grafana,prometheus,nginx,git,githubactions,bash,fedora,neoforge&theme=dark&perline=11" />
+    <img src="https://go-skill-icons.vercel.app/api/icons?i=c,cpp,java,go,unrealengine,cmake,python,docker,kubernetes,linux,postgresql,redis,ansible,terraform,grafana,prometheus,nginx,git,githubactions,jenkins,gitlabci,bash,fedora&theme=dark&perline=11" />
   </a>
 </p>
 
